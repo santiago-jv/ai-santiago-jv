@@ -4,6 +4,11 @@ All notable changes to `ai-santiago-jv` (`https://ai.santiago-jv.tech`) are docu
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-01
+
+### Features
+
+- feat(ui): include Java, Spring Boot, and Python in vacancy evaluation prompt chip (`20a6ae2`)
 ## [1.0.1] - 2026-11-25
 
 ### Bug Fixes
