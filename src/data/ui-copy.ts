@@ -29,7 +29,7 @@ export const UI_CONFIG = {
     {
       label: 'Evaluate a job vacancy',
       prompt:
-        'Evaluate how well Santiago fits a Senior Backend Engineer role (Remote, Indefinite-Term) using Node.js, NestJS, TypeScript, PostgreSQL, Redis, AWS, and Stripe.',
+        'Evaluate how well Santiago fits a Senior Backend Engineer role (Remote, Indefinite-Term) using Node.js, NestJS, TypeScript, Java, Spring Boot, Python, PostgreSQL, Redis, and AWS.',
     },
   ] satisfies PromptChip[],
 };
