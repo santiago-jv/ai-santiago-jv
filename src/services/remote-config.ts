@@ -94,7 +94,7 @@ export async function fetchRemoteSiteConfig(): Promise<RemotePublicSiteConfig> {
     const response = await fetch(`${baseUrl}/v1/config/public`, {
       method: 'GET',
       headers: { Accept: 'application/json' },
-      signal: AbortSignal.timeout(1800),
+      signal: AbortSignal.timeout(3500),
     });
     if (!response.ok) return cachedConfig || DEFAULT_CONFIG;
     const raw = (await response.json()) as RemotePublicSiteConfig & {
