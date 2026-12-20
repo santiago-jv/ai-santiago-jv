@@ -4,6 +4,11 @@ All notable changes to `ai-santiago-jv` (`https://ai.santiago-jv.tech`) are docu
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.2] - 2026-12-20
+
+### Bug Fixes
+
+- fix(a11y,docs): remove deprecated keyCode check and add Gemini docs (`3abd6d1`)
 ## [1.1.1] - 2026-12-16
 
 ### Bug Fixes
