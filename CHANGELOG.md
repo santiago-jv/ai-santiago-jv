@@ -4,6 +4,11 @@ All notable changes to `ai-santiago-jv` (`https://ai.santiago-jv.tech`) are docu
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.3] - 2026-12-20
+
+### Bug Fixes
+
+- fix(deps): apply compatible npm security updates (#1) (`9b4c5f5`)
 ## [1.1.2] - 2026-12-20
 
 ### Bug Fixes
